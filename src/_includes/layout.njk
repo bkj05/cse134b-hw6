@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ project.title or title }} | Benjamin Kettor Jr.</title>
+  <meta name="description" content="{{ project.summary or description }}">
+  <link rel="icon" href="{{ '/assets/favicon.svg' | fromPage(page.url) }}">
+  <link rel="stylesheet" href="{{ '/assets/styles.css' | fromPage(page.url) }}">
+  <script defer src="{{ '/assets/theme.js' | fromPage(page.url) }}"></script>
+  {% if project %}<script defer src="{{ '/assets/updates.js' | fromPage(page.url) }}"></script>{% endif %}
+</head>
+<body class="{{ bodyClass or 'about-page' }}">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header><p><a href="{{ '/' | fromPage(page.url) }}">Benjamin Kettor Jr.</a></p>
+    <nav aria-label="Main navigation"><ul>
+    {% for label, target in {Home:'/', Projects:'/projects/', About:'/about/', Contact:'/contact/'} %}
+      <li><a href="{{ target | fromPage(page.url) }}"{% if target == page.url %} aria-current="page"{% endif %}>{{ label }}</a></li>
+    {% endfor %}</ul></nav>
+    <button class="theme-toggle" type="button" hidden>Switch to dark theme</button>
+  </header>
+  {{ content | safe }}
+  {% include 'footer.njk' %}
+</body></html>

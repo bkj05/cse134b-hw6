@@ -1,0 +1,68 @@
+[
+  {
+    "slug": "esports-model-grader",
+    "title": "Esports Model Grader",
+    "topic": "Sports data",
+    "repo": "bkj05/esports-model-grader-v1",
+    "summary": "A tool for comparing player statistics without losing their match context.",
+    "scope": "This is the early public version of the grader.",
+    "sections": [
+      {
+        "heading": "Why one average can mislead",
+        "text": "Two kill totals can describe different amounts of play. Putting a single-map result beside a two-map series without labeling the window makes the comparison look stronger than it is."
+      },
+      {
+        "heading": "What I built",
+        "text": "I worked on the interface and data workflow for kills, headshots, recent match windows, and opponent history. Showing the scope beside the statistic lets someone inspect the comparison before using it."
+      },
+      {
+        "heading": "Limits",
+        "text": "Older match records and incomplete headshot data limit coverage. A projection is an estimate; the interface needs to make missing context as visible as the number itself."
+      }
+    ]
+  },
+  {
+    "slug": "contact-form",
+    "title": "Accessible contact form",
+    "topic": "Web interaction",
+    "repo": "bkj05/cse134b-hw4",
+    "summary": "Two versions of a project inquiry form show what the browser can handle on its own and where JavaScript helps.",
+    "scope": "The form lives in the HW4 portfolio; the history below covers that repository.",
+    "sections": [
+      {
+        "heading": "Start with a working form",
+        "text": "A visitor can enter a name, email, and comment with a keyboard. Visible labels and native validation identify missing values, short comments, and malformed email addresses before submission."
+      },
+      {
+        "heading": "Make corrections easier",
+        "text": "The enhanced version keeps field-specific messages visible until the user fixes them. A remaining-character count warns near the limit without moving focus away from the message."
+      },
+      {
+        "heading": "A deliberate boundary",
+        "text": "The demo posts sample values to an HTTP testing endpoint so learners can inspect the request. It does not deliver email. The Contact page provides a direct email link for real inquiries."
+      }
+    ]
+  },
+  {
+    "slug": "portfolio-site",
+    "title": "Portfolio site",
+    "topic": "Web design",
+    "repo": "bkj05/cse134b-hw5",
+    "summary": "A client can move from an example of my work to a direct contact route, even when scripts are unavailable.",
+    "scope": "This repository shows the previous portfolio iteration, before the capstone migration.",
+    "sections": [
+      {
+        "heading": "What the visitor needs",
+        "text": "A potential client wants to see what I contributed before starting a conversation. Each case study describes the problem and gives the visitor a way to inspect the work."
+      },
+      {
+        "heading": "One source for repeated content",
+        "text": "Eleventy builds the navigation and footer from shared templates. Adding an entry to the project collection creates both an index link and a detail page."
+      },
+      {
+        "heading": "Where live data helps",
+        "text": "The portfolio builds its descriptions ahead of time. Only the latest repository change requires a request, and the visitor decides when to load it."
+      }
+    ]
+  }
+]

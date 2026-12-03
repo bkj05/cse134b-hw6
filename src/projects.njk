@@ -1,0 +1,9 @@
+---
+layout: layout.njk
+title: Projects
+permalink: /projects/index.html
+description: Case studies in websites and data tools.
+---
+<main id="main"><h1>Projects</h1><p>Pick a case study to see the problem, the decisions behind the work, and the public code.</p>
+{% for project in projects %}<article><p class="kicker">{{ project.topic }}</p><h2><a href="{{ project.slug }}/">{{ project.title }}</a></h2><p>{{ project.summary }}</p></article>{% endfor %}
+</main>

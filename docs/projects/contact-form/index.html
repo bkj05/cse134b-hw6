@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Accessible contact form | Benjamin Kettor Jr.</title>
+  <meta name="description" content="Two versions of a project inquiry form show what the browser can handle on its own and where JavaScript helps.">
+  <link rel="icon" href="../../assets/favicon.svg">
+  <link rel="stylesheet" href="../../assets/styles.css">
+  <script defer src="../../assets/theme.js"></script>
+  <script defer src="../../assets/updates.js"></script>
+</head>
+<body class="about-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header><p><a href="../../">Benjamin Kettor Jr.</a></p>
+    <nav aria-label="Main navigation"><ul>
+    
+      <li><a href="../../">Home</a></li>
+    
+      <li><a href="../">Projects</a></li>
+    
+      <li><a href="../../about/">About</a></li>
+    
+      <li><a href="../../contact/">Contact</a></li>
+    </ul></nav>
+    <button class="theme-toggle" type="button" hidden>Switch to dark theme</button>
+  </header>
+  <main id="main"><p><a href="../">All projects</a></p><p class="kicker">Web interaction</p>
+<h1>Accessible contact form</h1><p>Two versions of a project inquiry form show what the browser can handle on its own and where JavaScript helps.</p>
+<section><h2>Start with a working form</h2><p>A visitor can enter a name, email, and comment with a keyboard. Visible labels and native validation identify missing values, short comments, and malformed email addresses before submission.</p></section><section><h2>Make corrections easier</h2><p>The enhanced version keeps field-specific messages visible until the user fixes them. A remaining-character count warns near the limit without moving focus away from the message.</p></section><section><h2>A deliberate boundary</h2><p>The demo posts sample values to an HTTP testing endpoint so learners can inspect the request. It does not deliver email. The Contact page provides a direct email link for real inquiries.</p></section>
+<section><h2>Recent project updates</h2><p>The form lives in the HW4 portfolio; the history below covers that repository. Check the latest public change and open its diff to inspect the work yourself.</p>
+<p><a href="https://github.com/bkj05/cse134b-hw4">Browse the public repository</a></p>
+<button type="button" id="view" aria-controls="updates" aria-pressed="false" hidden>Show commit details</button>
+<project-updates id="updates" data-repo="bkj05/cse134b-hw4"><p>Commit history is available <a href="https://github.com/bkj05/cse134b-hw4/commits">on GitHub</a>.</p></project-updates>
+<noscript><p>Live updates require JavaScript. The case study and repository links work without it.</p></noscript></section>
+</main>
+
+  <footer><p>Benjamin Kettor Jr. · Computer Science, UC San Diego</p><p><a href="../../contact/">Contact</a> · <a href="https://github.com/bkj05">GitHub</a></p></footer>
+
+</body></html>

@@ -1,0 +1,17 @@
+---
+layout: layout.njk
+pagination:
+  data: projects
+  size: 1
+  alias: project
+permalink: "/projects/{{ project.slug }}/index.html"
+---
+<main id="main"><p><a href="../">All projects</a></p><p class="kicker">{{ project.topic }}</p>
+<h1>{{ project.title }}</h1><p>{{ project.summary }}</p>
+{% for section in project.sections %}<section><h2>{{ section.heading }}</h2><p>{{ section.text }}</p></section>{% endfor %}
+<section><h2>Recent project updates</h2><p>{{ project.scope }} Check the latest public change and open its diff to inspect the work yourself.</p>
+<p><a href="https://github.com/{{ project.repo }}">Browse the public repository</a></p>
+<button type="button" id="view" aria-controls="updates" aria-pressed="false" hidden>Show commit details</button>
+<project-updates id="updates" data-repo="{{ project.repo }}"><p>Commit history is available <a href="https://github.com/{{ project.repo }}/commits">on GitHub</a>.</p></project-updates>
+<noscript><p>Live updates require JavaScript. The case study and repository links work without it.</p></noscript></section>
+</main>
